@@ -7,7 +7,18 @@ public class Sphere extends Shape {
     }
 
     @Override
+    public double surface_area() {
+        return 4.0 * Math.PI * Math.pow(radius, 2);
+    }
+
+    @Override
+    public double volume() {
+        return (4.0/3.0) * Math.PI * Math.pow(radius, 3);
+    }
+
+    @Override
     public String toString() {
-        return "Surface Area: " + surface_area() + "\nVolume: " + volume();
+        return String.format("Sphere Surface Area: %.2f%nSphere Volume: %.2f", surface_area(), volume());
     }
 }
+

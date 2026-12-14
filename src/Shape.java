@@ -1,12 +1,7 @@
+//the abstract class that will be extended by Sphere, Cylinder, and Cone
 public abstract class Shape {
 
-
-    abstract double surface_area();
-    abstract double volume();
-
-
-    public static void main(String[] args) {
-
-    }
+    public abstract double surface_area();
+    public abstract double volume();
 
 }
